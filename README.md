@@ -14,6 +14,10 @@ An MCP server that delivers real-time market odds from Polymarket, enabling AI a
 - **Prompt Support**: Includes a prompt template for analyzing specific markets.
 - **Formatted Outputs**: Uses `tabulate` for clean, readable table outputs and handles JSON parsing for outcomes and prices.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-polymarket-predictions-mcp).
+
 ## Installation
 
 ### Prerequisites
